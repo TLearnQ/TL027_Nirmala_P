@@ -1,0 +1,9 @@
+2025-12-13 09:08:57,362 | INFO | Starting service extraction
+2025-12-13 09:08:57,363 | INFO | Loading YAML: D:\3GPP_API_ASSIGNMENT\yamls\TS24283_Lms_Information.yaml
+2025-12-13 09:08:57,399 | INFO | Extracted endpoint: POST /requests
+2025-12-13 09:08:57,399 | INFO | Extracted endpoint: POST /subscriptions
+2025-12-13 09:08:57,399 | INFO | Extracted endpoint: PUT /subscriptions/{subscriptionId}
+2025-12-13 09:08:57,399 | INFO | Extracted endpoint: DELETE /subscriptions/{subscriptionId}
+2025-12-13 09:08:57,399 | INFO | Extracted endpoint: POST /configrequest
+2025-12-13 09:08:57,401 | INFO | Services saved
+2025-12-13 09:08:57,402 | INFO | Summary saved successfully
